@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#052e16"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <rect width="600" height="660" fill="url(#bg)"/>
+  <ellipse cx="300" cy="590" rx="150" ry="22" fill="#000" opacity="0.45"/>
+  <g transform="translate(300, 95)" filter="url(#drop)">
+    <!-- White base with iconic green chevron pattern -->
+    <path d="M-92,18 L-198,86 L-156,214 L-96,184 L-102,462 L102,462 L96,184 L156,214 L198,86 L92,18 L48,4 C30,36 -30,36 -48,4 Z" fill="#f8fafc"/>
+    <path d="M-92,18 L-198,86 L-156,214 L-96,184 Z" fill="#15803d"/>
+    <path d="M92,18 L198,86 L156,214 L96,184 Z" fill="#15803d"/>
+    <!-- Zigzag retro chevron stripes -->
+    <polygon points="-98,170 0,115 98,170 98,215 0,160 -98,215" fill="#15803d"/>
+    <polygon points="-99,245 0,190 99,245 99,290 0,235 -99,290" fill="#16a34a"/>
+    <polygon points="-100,320 0,265 100,320 100,365 0,310 -100,365" fill="#15803d"/>
+    <!-- Collar -->
+    <path d="M-48,4 C-30,36 30,36 48,4 L36,-4 C20,24 -20,24 -36,-4 Z" fill="#15803d"/>
+    <!-- Eagle crest -->
+    <circle cx="0" cy="95" r="22" fill="#15803d" stroke="#facc15" stroke-width="3"/>
+    <text x="0" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="900" fill="#ffffff">NGA 94</text>
+  </g>
+</svg>

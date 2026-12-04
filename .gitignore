@@ -1,0 +1,24 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build output
+/.next/
+/out/
+/build
+
+# Environment files
+.env
+.env*.local
+
+# Local runtime uploads and fallback database (keep sample-data clean)
+/public/uploads/*
+!/public/uploads/.gitkeep
+/data/store.json
+
+# Misc
+.DS_Store
+*.log
+*.tsbuildinfo
+next-env.d.ts
